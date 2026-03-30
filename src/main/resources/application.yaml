@@ -6,7 +6,7 @@ spring:
     config:
       server:
         git:
-          uri: https://github.com/harsha200210/Project_Configuration.git
+          uri: https://github.com/thejan25004/Project_configuration.git
           search-paths: platform,services
         native:
           search-locations:
